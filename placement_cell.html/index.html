@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Cell</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<!--GOOGLE FONTS-->
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Play&display=swap" rel="stylesheet"> 
+</head>
+<style>
+* {box-sizing: border-box}
+body {font-family: Verdana, sans-serif; margin:0}
+.mySlides {display: none}
+img {vertical-align: middle;}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+/* Caption text */
+.text {
+  color: #000000;
+  font-size: 30px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+/* Number text (1/3 etc) */
+.numbertext {
+  color:rgb(0,0,0);
+  font-size: 30px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+.numbertext2 {
+  color:rgb(0,0,0);
+  font-size: 30px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+.numbertext3{
+  color: #000000;
+  font-size: 30px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+    body{
+        -ms-scrollbar-base-color : orange;
+        margin-bottom: 200%;
+        }
+    
+    
+       ::-webkit-scrollbar{
+            width: 10px;
+            height: 10px;
+            scrollbar-width:auto ;
+        }
+        ::-webkit-scrollbar-thumb{
+            background-color: linear-gradient(transparent,#727D76);
+            border-radius : 10px;
+        }
+        ::-webkit-scrollbar-track{
+            background-color:#AAA5B6 ;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb-hover{
+            background: #000000 ;
+        }
+</style>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <img src="../img/logo.png" height="120px" width="100px" >
+            </div>
+            <div class="college_name" >
+             <h1 >Sridevi women's engineering college</h1>
+            </div>
+            <div >
+                <button class="button" height="100px">learn more</button>
+            </div>
+        </div>    
+        
+        <div class="welcome">
+
+            <p> ...
+
+            </p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Student Registration</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        </div>  
+    </div> 
+    <h1 class="placement_cell"> Welcome to the placement cell</h1>
+    <main>
+        <section>
+            <h2>About Us</h2>
+            <p class="about_us">Placement Cell is an integral part of the college constituted in the academic year 2005-06. The College not only imparts quality education but also ensures that the students secure suitable placements.The goal of Training & Placement Cell is to provide employment opportunities & training to students in leading organizations.
+
+                The placement cell coordinates well with the corporate sector and provides well-developed infrastructure to facilitate the various employability skill activities and campus selection programmes ensuring smooth functioning of the placement activities.The cell co-ordinates to train and prepare the students for placements, which is initiated with the various skill enhancement programmes with a motive to equip the students with the required Soft skills, Hard Skills and Life skills and making them fit for the prerequisites of the industry.
+                
+                The Training & Placement Cell firmly believes in Industry-Institute Interaction. In order to accomplish the same, the cell organizes Experiential learning sessions through technical talks, seminars and workshops to provide a platform for the budding students to interact with professionals from various industries and thus making an attempt to bridge the gap between theoretical concepts and practical applications with an intent to mould them to be industry-ready.</p>
+        </section>
+        <!-- Slideshow container -->
+<div class="slideshow-container">
+
+    <!-- Full-width images with number and caption text -->
+    <div class="mySlides fade">
+      <div class="numbertext">1 / 3</div>
+      <img src="career_guidance.png" style="width:1000px">
+      <div class="text"></div>
+    </div>
+  
+    <div class="mySlides fade">
+      <div class="numbertext@">2 / 3</div>
+      <img src="../img/HRround.png" style="width:1000px">
+      <div class="text"></div>
+    </div>
+  
+    <div class="mySlides fade">
+      <div class="numbertext3">3 / 3</div>
+      <img src="../img/training.png" style="width:1000px">
+      <div class="text">Students are well trained</div>
+    </div>
+  
+    <!-- Next and previous buttons -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+  </div>
+  <br>
+  
+  <!-- The dots/circles -->
+  <div style="text-align:center">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+  </div>
+        <section>
+            <h2>Services</h2>
+            <ul>
+                <li>Career Counseling</li>
+                <li>Skill Development</li>
+                <li>Internship and Job Opportunities</li>
+                <li>On-Campus Recruitment</li>
+                <li>Industry Interaction</li>
+            </ul>
+        </section>
+    </main>
+    <div class="footer">
+        <div class="row">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-youtube"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>                
+        </div>
+        <div class="row">
+            <ul>
+                <li><a href="#">contact us</a></li>
+                <li><a href="#">Our services</a></li>
+                <li><a href="#">Privacy policy</a></li>
+                <li><a href="#">Terms and conditions</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+        <div class="row">Inferno Copy rights 2024 inferno-All rights reserved || Designed By: Bhargavi Reddy and Gnapika </div>
+    </div>
+    <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
+        
+        function plusSlides(n) {
+          showSlides(slideIndex += n);
+        }
+        
+        function currentSlide(n) {
+          showSlides(slideIndex = n);
+        }
+        
+        function showSlides(n) {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          if (n > slides.length) {slideIndex = 1}    
+          if (n < 1) {slideIndex = slides.length}
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";  
+          }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex-1].style.display = "block";  
+          dots[slideIndex-1].className += " active";
+        }
+        </script>
+        
+    
+      
+    
+</body>
+</html>
